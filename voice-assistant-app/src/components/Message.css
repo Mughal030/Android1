@@ -1,0 +1,25 @@
+.message {
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  margin-bottom: 0.5rem;
+  max-width: 80%;
+}
+
+.user-message {
+  background-color: #6366F1;
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+.assistant-message {
+  background-color: #e5e7eb;
+  color: #111827;
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+}
+
+.conversation-log {
+  display: flex;
+  flex-direction: column;
+}

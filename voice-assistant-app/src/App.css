@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex-grow: 1;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+}
+
+.conversation-log {
+  flex-grow: 1;
+}
+
+header {
+  background-color: #6366F1;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+}
+
+header nav {
+  position: absolute;
+  top: 1.5rem;
+  right: 1rem;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.conversation-log {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.input-area {
+  padding: 1rem;
+  background-color: #fff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.voice-input-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #6366F1;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.voice-input-button.listening {
+  background-color: #ef4444;
+}
